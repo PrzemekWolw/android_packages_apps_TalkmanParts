@@ -7,10 +7,10 @@
 // Quick Settings tile (power/README.md of the device tree), with a
 // launcher icon.
 android_app {
-    name: "CitymanParts",
+    name: "TalkmanParts",
     srcs: [
         "src/**/*.java",
-        ":CitymanCameraKeyConfig",
+        ":TalkmanCameraKeyConfig",
     ],
     resource_dirs: ["res"],
     certificate: "platform",
@@ -32,14 +32,14 @@ android_app {
 }
 
 filegroup {
-    name: "CitymanCameraKeyConfig",
+    name: "TalkmanCameraKeyConfig",
     srcs: ["keyhandler/src/org/lineageos/cityman/keyhandler/CameraKeyConfig.java"],
 }
 
 // Camera button handler, loaded into system_server through
 // config_deviceKeyHandlerLibs.
 java_library {
-    name: "CitymanKeyHandler",
+    name: "TalkmanKeyHandler",
     srcs: ["keyhandler/src/**/*.java"],
     system_ext_specific: true,
     installable: true,
