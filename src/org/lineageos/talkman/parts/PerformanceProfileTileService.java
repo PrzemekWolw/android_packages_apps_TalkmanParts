@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-package org.lineageos.cityman.parts;
+package org.lineageos.talkman.parts;
 
 import android.service.quicksettings.Tile;
 import android.service.quicksettings.TileService;

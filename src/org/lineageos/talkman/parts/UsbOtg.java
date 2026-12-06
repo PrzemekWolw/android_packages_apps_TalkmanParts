@@ -3,20 +3,20 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-package org.lineageos.cityman.parts;
+package org.lineageos.talkman.parts;
 
 import android.os.SystemProperties;
 
 /**
  * USB OTG switch. No driver reports the USB-C role on this phone, so the host
- * role is chosen by hand: init.cityman.rc turns vendor.cityman.otg into the
+ * role is chosen by hand: init.talkman.rc turns vendor.talkman.otg into the
  * usb power supply's usb_otg property, which starts the USB host and VBUS.
  * The property is not persistent: after a reboot the port is back in device
  * mode.
  */
 public final class UsbOtg {
 
-    private static final String PROP_OTG = "vendor.cityman.otg";
+    private static final String PROP_OTG = "vendor.talkman.otg";
 
     private UsbOtg() {}
 

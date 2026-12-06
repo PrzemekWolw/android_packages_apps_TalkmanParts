@@ -33,7 +33,7 @@ android_app {
 
 filegroup {
     name: "TalkmanCameraKeyConfig",
-    srcs: ["keyhandler/src/org/lineageos/cityman/keyhandler/CameraKeyConfig.java"],
+    srcs: ["keyhandler/src/org/lineageos/talkman/keyhandler/CameraKeyConfig.java"],
 }
 
 // Camera button handler, loaded into system_server through

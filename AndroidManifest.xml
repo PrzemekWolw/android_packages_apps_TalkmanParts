@@ -4,7 +4,7 @@
      SPDX-License-Identifier: Apache-2.0
 -->
 <manifest xmlns:android="http://schemas.android.com/apk/res/android"
-    package="org.lineageos.cityman.parts"
+    package="org.lineageos.talkman.parts"
     android:sharedUserId="android.uid.system">
 
     <application
@@ -38,7 +38,7 @@
                 android:resource="@string/perf_profile_title" />
             <meta-data
                 android:name="com.android.settings.summary_uri"
-                android:value="content://org.lineageos.cityman.parts.summary/getDynamicSummary" />
+                android:value="content://org.lineageos.talkman.parts.summary/getDynamicSummary" />
             <meta-data
                 android:name="com.android.settings.icon"
                 android:resource="@drawable/ic_perf_profile" />
@@ -68,7 +68,7 @@
 
         <provider
             android:name=".SummaryProvider"
-            android:authorities="org.lineageos.cityman.parts.summary"
+            android:authorities="org.lineageos.talkman.parts.summary"
             android:exported="true" />
 
         <service

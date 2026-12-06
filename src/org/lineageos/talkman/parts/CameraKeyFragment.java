@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-package org.lineageos.cityman.parts;
+package org.lineageos.talkman.parts;
 
 import android.app.Activity;
 import android.app.AlertDialog;
@@ -28,7 +28,7 @@ import androidx.preference.Preference;
 import androidx.preference.PreferenceFragmentCompat;
 import androidx.preference.SwitchPreference;
 
-import org.lineageos.cityman.keyhandler.CameraKeyConfig;
+import org.lineageos.talkman.keyhandler.CameraKeyConfig;
 
 import java.text.Collator;
 import java.util.ArrayList;
@@ -172,7 +172,7 @@ public class CameraKeyFragment extends PreferenceFragmentCompat {
                     showPicker(activity, apps, setting);
                 }
             });
-        }, "CitymanPartsApps").start();
+        }, "TalkmanPartsApps").start();
     }
 
     private static List<AppEntry> loadApps(Context context, PackageManager pm) {

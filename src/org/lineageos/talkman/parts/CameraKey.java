@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-package org.lineageos.cityman.parts;
+package org.lineageos.talkman.parts;
 
 import android.content.ComponentName;
 import android.content.Context;
@@ -12,7 +12,7 @@ import android.hardware.camera2.CameraAccessException;
 import android.hardware.camera2.CameraCharacteristics;
 import android.hardware.camera2.CameraManager;
 
-import org.lineageos.cityman.keyhandler.CameraKeyConfig;
+import org.lineageos.talkman.keyhandler.CameraKeyConfig;
 
 /** Labels and availability of the camera button settings. */
 final class CameraKey {

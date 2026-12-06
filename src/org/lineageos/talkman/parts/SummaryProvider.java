@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-package org.lineageos.cityman.parts;
+package org.lineageos.talkman.parts;
 
 import android.content.ContentProvider;
 import android.content.ContentValues;

@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-package org.lineageos.cityman.keyhandler;
+package org.lineageos.talkman.keyhandler;
 
 import android.app.ActivityManager;
 import android.app.ActivityTaskManager;
@@ -41,7 +41,7 @@ import com.android.internal.os.DeviceKeyHandler;
 import java.util.List;
 
 /**
- * The two-stage camera button of the Lumia 950 XL (PM8994 GPIOs 4 and 5).
+ * The two-stage camera button of the Lumia 950 (PM8994 GPIOs 4 and 5).
  *
  * With a camera app in front the key events go to it, so half press focuses
  * and full press takes the photo. Otherwise the button runs the chosen
@@ -56,7 +56,7 @@ import java.util.List;
  */
 public final class KeyHandler implements DeviceKeyHandler {
 
-    private static final String TAG = "CitymanKeyHandler";
+    private static final String TAG = "TalkmanKeyHandler";
 
     /* Linux KEY_CAMERA_FOCUS and KEY_CAMERA_SNAPSHOT */
     private static final int SCAN_FOCUS = 0x210;
@@ -334,7 +334,7 @@ public final class KeyHandler implements DeviceKeyHandler {
 
     private void wakeUp() {
         mContext.getSystemService(PowerManager.class).wakeUp(SystemClock.uptimeMillis(),
-                PowerManager.WAKE_REASON_CAMERA_LAUNCH, "org.lineageos.cityman:CAMERA_KEY");
+                PowerManager.WAKE_REASON_CAMERA_LAUNCH, "org.lineageos.talkman:CAMERA_KEY");
     }
 
     private void launchCamera() {

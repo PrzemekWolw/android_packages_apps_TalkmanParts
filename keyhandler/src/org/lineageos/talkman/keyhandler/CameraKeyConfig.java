@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-package org.lineageos.cityman.keyhandler;
+package org.lineageos.talkman.keyhandler;
 
 import android.content.ComponentName;
 import android.content.ContentResolver;

@@ -3,7 +3,7 @@
  * SPDX-License-Identifier: Apache-2.0
  */
 
-package org.lineageos.cityman.parts;
+package org.lineageos.talkman.parts;
 
 import android.content.Context;
 import android.net.Uri;
@@ -24,7 +24,7 @@ public final class PerformanceProfile {
     private static final String PROP_PROFILE = "persist.vendor.power.profile";
 
     /* Dynamic summary of the Settings > Battery entry (SummaryProvider). */
-    public static final String SUMMARY_AUTHORITY = "org.lineageos.cityman.parts.summary";
+    public static final String SUMMARY_AUTHORITY = "org.lineageos.talkman.parts.summary";
     public static final Uri SUMMARY_URI =
             Uri.parse("content://" + SUMMARY_AUTHORITY + "/getDynamicSummary");
 

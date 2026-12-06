@@ -31,8 +31,8 @@
         android:icon="@drawable/ic_camera_key"
         android:persistent="false">
         <intent
-            android:targetPackage="org.lineageos.cityman.parts"
-            android:targetClass="org.lineageos.cityman.parts.CameraKeyActivity" />
+            android:targetPackage="org.lineageos.talkman.parts"
+            android:targetClass="org.lineageos.talkman.parts.CameraKeyActivity" />
     </Preference>
 
     <com.android.settingslib.widget.FooterPreference
